@@ -4,3 +4,5 @@ The use of the editor is optional, it is possible to create the necessary requir
 
 ### [**The Main Browser**](https://github.com/Jumbax/RoaREngine/wiki/The-Main-Browser)
 ### [**Container**](https://github.com/Jumbax/RoaREngine/wiki/Container)
+### [**ClipBank**](https://github.com/Jumbax/RoaREngine/wiki/ClipBank)
+### [**Configuration**](https://github.com/Jumbax/RoaREngine/wiki/Configuration)
