@@ -2,4 +2,4 @@ The first time you open the editor window, you will get a warning message asking
 
 The use of the editor is optional, it is possible to create the necessary required files for operations and set the settings even outside of it, to do so right click/Create/RoarEngine/…
 
-[The Main Browser](https://github.com/Jumbax/RoaREngine/wiki/The-Main-Browser)
+[**The Main Browser**](https://github.com/Jumbax/RoaREngine/wiki/The-Main-Browser)
