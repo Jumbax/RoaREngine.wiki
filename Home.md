@@ -11,3 +11,6 @@ The engine uses Scriptable Object so take a look to the Unity’s documentation 
 ### [**The Audio Editor**](https://github.com/Jumbax/RoaREngine/wiki/The-Audio-Editor)
 ### [**Functions**](https://github.com/Jumbax/RoaREngine/wiki/Functions)
 ### [**Known Issues**](https://github.com/Jumbax/RoaREngine/wiki/Known-Issues)
+
+
+**Supported Unity versions 2020.3.0 or higher**
