@@ -1,0 +1,2 @@
+- Gameplay: If a Container is played in Awake and has a delay in the configuration, it is delayed by 0.5-1 second more.
+- Editor: The Play in editor seems to have the reverse problem, non-looped songs finish shortly earlier than they should.
