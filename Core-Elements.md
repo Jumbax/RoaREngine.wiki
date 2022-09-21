@@ -1,0 +1,9 @@
+- RoaRManager: put on a game object to have a persistent (doesn’t get deleted when scene changes in order to fade between scenes). It offers all the API that is possible to call. It use static and public Action and Func accessible from any script without the referement to the manager object.
+- RoarEmitter: it rappresents the base emitter for any music or sound. With the audioSource Unity’s component it has to be on a gameObject in order to do his job.
+- RoarContainerBank: this needs to be inserted in every scene. This object’s field “RoarContainersBank” represents the BANK of the sounds that this scene will contain.
+- RoaRContainersBank: the object with this script will contain all the audio that will be reproduced in a scene. It is possible to use the same one for multiple scenes, it is also possible to use a single one for the entire game, but it is advisable to have several of them to load only the necessary audio and not to have some unused. The RoaRContainersBank are made up of Containers.
+- RoaRContainer: the fundamental element and the basis of RoaREngine containers are the set of audio files (RoaRClipsBank) and configurations (RoaRConfiguration). It is possible to have multiple containers with the same clipsBank and different configurations and vice versa.
+- RoaRClipsBank: they collect the actual audio files and represent a single sound or a multitude.
+- RoaRConfiguration: represents a single configuration that you want to apply to one or more sounds.
+
+It is possible to create RoaRContainer, RoaRClipsBank and RoaRConfiguration via editor or right click/Create/RoaRManager/...
