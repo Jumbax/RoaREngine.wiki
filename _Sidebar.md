@@ -9,7 +9,7 @@
 * [The Main Browser](https://github.com/Jumbax/RoaREngine/wiki/The-Main-Browser)
 * [Container](https://github.com/Jumbax/RoaREngine/wiki/Container)
 * [Clip Bank](https://github.com/Jumbax/RoaREngine/wiki/ClipBank)
-* [Configuration](https://github.com/Jumbax/RoaREngine/wiki/ClipBank)
+* [Configuration](https://github.com/Jumbax/RoaREngine/wiki/Configuration)
 
 [Functions](https://github.com/Jumbax/RoaREngine/wiki/Functions)
 
