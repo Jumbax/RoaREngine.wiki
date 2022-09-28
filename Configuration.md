@@ -2,7 +2,7 @@
 
 In this section it is possible to define all the characteristics that you want the audio files should have.
 
-- AudioMixerGroup: The Mixer you want to assign to the Container. As for the creation of Mixer, Bus and Parameters, I refer to Unity documentation. https://docs.unity3d.com/Manual/AudioMixer.htmlenzie(https://docs.unity3d.com/Manual/AudioMixer.html
+- AudioMixerGroup: The Mixer you want to assign to the Container. In order to call mixer’s functions put the mixers you create on this field. As for the creation of Mixer, Bus and Parameters, I refer to Unity documentation. https://docs.unity3d.com/Manual/AudioMixer.htmlenzie(https://docs.unity3d.com/Manual/AudioMixer.html
 - Priority: The priority the files have when Unity has to decide which ones to play or not due to overcrowding, for this I refer to Unity documentation as well. https://docs.unity3d.com/ScriptReference/AudioSource-priority.htmlreste(https://docs.unity3d.com/ScriptReference/AudioSource-priority.html
 - Start Time: If 0 the song will start from the beginning, otherwise the song will start from the timing indicated in the field.
 - Exclusive: Every time an audio is reproduced, if already present, it will be stopped in favor of the last one played.
