@@ -39,3 +39,8 @@ The functions take the information from the configurations of the Containers.
 - CallRemoveStopEvent: Removes the custom function from calls.
 - CallAddFinishedEvent: Adds a custom function called at the end of the clip. If you want to stop it, set the container.roarConfiguration.finishedEvent to false or call the RemoveFinishedEvent.
 - CallRemoveFinishedEvent: Removes the custom function from calls.
+- CallGetAudioMixerParameter(string audioMixerName, string parameter): Return the audio mixer parameter.
+- CallSetAudioMixerParameter(string audioMixerName, string parameter, float volume): Set the audio mixer’s parameter with the value you pass.
+- CallChangeAudioMixerSnapshot(string audioMixerName, string snapshot, float time): Change snapshot of an audio mixer. The time value is the fade time.
+- CallGetAudioMixer(string audioMixerName): Return the audio mixer.
+- CallSetAudioMixerVolumeWithSlider(string audioMixerName, string volumeNameParameter, float volume):  You need to use this If you want to change the volume of a mixer with a slider. Because of the nature of db, if you just link a slider’s value to the mixer’s volume, you'd have a bad relation between them. This function applies an equation to resolve the issue.
