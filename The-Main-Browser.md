@@ -6,6 +6,4 @@ The image above represent the editor appearance. It is divided in 3 sections: Co
 
 The buttons at the bottom can be used to test the Configurations given to Containers without having to go into play. 
 
-To test the Container with “Play” the Configuration must exist and be present in the Configuration slot of the first section of the window. The Play button spawns a gameobject that will act as an Emitter. It gets deleted automatically when you press stop. If the Play button is used several times the Stop deletes only the last one created, so the remaining game object must be deleted manually.
-
-Fade doesn’t work in editor.
+To test the Container with “Play” the Configuration must exist and be present in the Configuration slot of the first section of the window. The Play button spawns a gameobject that will act as an Emitter. It gets deleted automatically when you press stop.
