@@ -4,6 +4,6 @@
 - Create a game object to which assign the RoarEmitter script and the native Unity Audio Source component, make it a prefab and put it in the RoarManager “Roar Emitter” field.
 - The RoarManager field Count refers to how many emitters will be spawned at the start of the scene. When no emitter will be available to play because they are occupied already, others will be spawned and activated. My advice is to test the scene and check the average of simultaneously active emitters you reach at and start from that number.
 - The "Containers Bank" field of the RoaRContainerBank object must be filled with an object that must be created: right click/Create/RoarEngine/RoarContainersBank.
-- The AudioMixers field is optional. If you want to use it, you can create one or more mixers and assign them to the fields. (mixer documentation: https://docs.unity3d.com/Manual/AudioMixer.htmlenzie(https://docs.unity3d.com/Manual/AudioMixer.html).
+- The AudioMixers field is optional. If you want to use it, you can create one or more mixers and assign them to the fields. (mixer documentation: https://docs.unity3d.com/Manual/AudioMixer.htmlenzie(https://docs.unity3d.com/Manual/AudioMixer.html). In order to call mixer’s functions put the mixers you create on this field.
 - Create the containers with their banks and configurations via editor or with right click/Create/RoarEngine/...
 - Assign the RoarContainers to the RoarContainerBank of the scene in which they will be used.
