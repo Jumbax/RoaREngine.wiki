@@ -3,10 +3,10 @@ When referring to a Container, it is always referred to by string, that is the C
 The functions take the information from the configurations of the Containers.
 **All the functions are in the RoarEngine namespace.**
 
-- CallPlay (string containerName, Transform parent = false): Plays the container. If you want a 2D, non-spatialized sound, pass null as the parent, otherwise pass the object to which you want to attach the emitter. (If specified in the configuration a fade will also be applyed).
-- CallPause (string containerName): Pauses the container. (If specified in the configuration a fade will also be applyed).
-- CallResume (string containerName): Resumes the container. (If specified in the configuration a fade will be applyed).
-- CallStop (string containerName): Stop the container. (If specified in the configuration a fade will be applyed).
+- CallPlay (string containerName, Transform parent): Plays the container. If you want a 2D, non-spatialized sound, pass null as the parent, otherwise pass the object to which you want to attach the emitter. (If specified in the configuration a fade will also be applyed).
+- CallPause (string containerName, Transform parent): Pauses the container. (If specified in the configuration a fade will also be applyed).
+- CallResume (string containerName, Transform parent): Resumes the container. (If specified in the configuration a fade will be applyed).
+- CallStop (string containerName, Transform parent): Stop the container. (If specified in the configuration a fade will be applyed).
 - CallStopAll (): Call the Stop on all active emitters.
 - CallPauseAll (): Call the Pause on all active emitters.
 - CallResumeAll (): Call the Resume on all active emitters.
